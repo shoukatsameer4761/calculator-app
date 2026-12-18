@@ -9,7 +9,7 @@ function RootNavigator() {
   const theme = makeTheme(settings.theme);
   return (
     <>
-      <StatusBar style={settings.theme === 'dark' ? 'light' : 'dark'} backgroundColor={theme.colors.background} />
+      <StatusBar style={settings.theme === 'dark' ? 'light' : 'dark'} />
       {ready ? <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: theme.colors.background } }} /> :
         <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: theme.colors.background }}><ActivityIndicator color={theme.colors.accent} /></View>}
     </>

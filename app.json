@@ -1,19 +1,20 @@
 {
   "expo": {
-    "name": "Calcora",
-    "slug": "calcora",
+    "name": "Calyndo",
+    "slug": "calyndo",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
-    "scheme": "calcora",
+    "scheme": "calyndo",
     "newArchEnabled": true,
     "icon": "./assets/icon.png",
     "android": {
-      "package": "com.sameer447.calcora",
+      "package": "com.sameer447.calyndo",
       "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#EAF3F0",
-        "foregroundImage": "./assets/adaptive-icon.png"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "monochromeImage": "./assets/calyndo-monochrome.png"
       }
     },
     "plugins": [
@@ -21,7 +22,7 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/icon.png",
+          "image": "./assets/calyndo-splash.png",
           "imageWidth": 160,
           "resizeMode": "contain",
           "backgroundColor": "#F6F8F5"

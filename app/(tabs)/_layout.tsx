@@ -28,7 +28,7 @@ export default function TabLayout() {
       tabBarLabelStyle: { fontSize: 11, fontWeight: '600' },
       tabBarIcon: ({ color, size }) => {
         const name = icons[route.name as keyof typeof icons] ?? 'circle-outline';
-        return <MaterialCommunityIcons name={name} color={color} size={size} />;
+        return <MaterialCommunityIcons name={name} color={color as string} size={size} />;
       },
     })}>
       <Tabs.Screen name="index" options={{ title: 'Calculator' }} />

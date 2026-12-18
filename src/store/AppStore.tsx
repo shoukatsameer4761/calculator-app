@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { ThemeMode } from '@/theme/theme';
 
-const STORE_KEY = 'calcora.app-state.v1';
+const STORE_KEY = 'calyndo.app-state.v1';
 
 export type HistoryEntry = { id: string; expression: string; result: string; createdAt: number };
 export type AppSettings = { theme: ThemeMode; haptics: boolean; precision: number };

@@ -104,7 +104,7 @@ export default function CalculatorScreen() {
 
   return (
     <Screen contentStyle={styles.screen}>
-      <PageHeader title="Calcora" subtitle="A little clarity in every calculation" />
+      <PageHeader title="Calyndo" subtitle="Everyday math, made calm" />
       <View style={[styles.display, { backgroundColor: theme.colors.surface, borderColor: theme.colors.border }]}>
         <View style={styles.displayTop}>
           <Text style={[styles.displayHint, { color: theme.colors.muted }]} numberOfLines={1}>{expression ? 'Expression' : 'Your calculation'}</Text>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="54" y1="14" x2="986" y2="492" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102826"/><stop offset="1" stop-color="#1C4640"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="838" y1="74" x2="563" y2="467" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72E3C0" stop-opacity=".22"/><stop offset="1" stop-color="#72E3C0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="590" y="23" width="421" height="510" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/><feGaussianBlur in="BackgroundImageFix" stdDeviation="18"/>
+      <feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur"/><feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="10"/><feGaussianBlur stdDeviation="14"/><feComposite in2="hardAlpha" operator="out"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0.05 0 0 0 0 0.04 0 0 0 0.32 0"/><feBlend in2="effect1_backgroundBlur" result="effect2_dropShadow"/><feBlend in="SourceGraphic" in2="effect2_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="500" fill="url(#bg)"/>
+  <circle cx="812" cy="233" r="263" fill="url(#glow)"/>
+  <circle cx="91" cy="437" r="1.5" fill="#72E3C0" fill-opacity=".55"/><circle cx="457" cy="71" r="1.5" fill="#F3D77A" fill-opacity=".65"/>
+  <circle cx="509" cy="409" r="1.2" fill="#72E3C0" fill-opacity=".45"/><circle cx="597" cy="115" r="1.4" fill="#F3D77A" fill-opacity=".45"/>
+  <g transform="translate(70 70) scale(.24)">
+    <path d="M344 143a158 158 0 1 0 0 226" stroke="#72E3C0" stroke-width="42" stroke-linecap="round"/>
+    <path d="M350 224h70M350 288h70" stroke="#F3D77A" stroke-width="25" stroke-linecap="round"/>
+    <circle cx="258" cy="256" r="18" fill="#F6F8F5"/>
+  </g>
+  <text x="178" y="119" fill="#F6F8F5" font-family="Avenir Next, Manrope, Arial, sans-serif" font-size="35" font-weight="700" letter-spacing="-.8">calyndo</text>
+  <text x="72" y="228" fill="#F6F8F5" font-family="Avenir Next, Manrope, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.4">Everyday math,</text>
+  <text x="72" y="292" fill="#72E3C0" font-family="Avenir Next, Manrope, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.4">made calm.</text>
+  <text x="76" y="347" fill="#D6E5DF" font-family="Avenir Next, Manrope, Arial, sans-serif" font-size="20" font-weight="500" letter-spacing=".2">Calculate. Convert. Keep your numbers close.</text>
+  <g filter="url(#shadow)" transform="rotate(5 795 270)">
+    <rect x="661" y="48" width="275" height="416" rx="33" fill="#F7FAF7"/>
+    <rect x="679" y="66" width="239" height="131" rx="23" fill="#EAF3F0"/>
+    <text x="702" y="99" fill="#71827C" font-family="Avenir Next, Manrope, Arial, sans-serif" font-size="13" font-weight="600">Expression</text>
+    <text x="897" y="150" text-anchor="end" fill="#172C29" font-family="Avenir Next, Manrope, Arial, sans-serif" font-size="30" font-weight="600">18.5 × 4</text>
+    <text x="897" y="179" text-anchor="end" fill="#167C68" font-family="Avenir Next, Manrope, Arial, sans-serif" font-size="16" font-weight="700">= 74</text>
+    <g font-family="Avenir Next, Manrope, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+      <rect x="679" y="205" width="53" height="37" rx="12" fill="#D9EEE7"/><text x="705" y="229" fill="#167C68">AC</text>
+      <rect x="741" y="205" width="53" height="37" rx="12" fill="#D9EEE7"/><text x="767" y="229" fill="#167C68">(</text>
+      <rect x="803" y="205" width="53" height="37" rx="12" fill="#D9EEE7"/><text x="829" y="229" fill="#167C68">)</text>
+      <rect x="865" y="205" width="53" height="37" rx="12" fill="#D9EEE7"/><text x="891" y="229" fill="#167C68">⌫</text>
+      <rect x="679" y="248" width="53" height="37" rx="12" fill="#D9EEE7"/><text x="705" y="272" fill="#167C68">%</text>
+      <rect x="741" y="248" width="53" height="37" rx="12" fill="#D9EEE7"/><text x="767" y="272" fill="#167C68">±</text>
+      <rect x="803" y="248" width="53" height="37" rx="12" fill="#D9EEE7"/><text x="829" y="272" fill="#167C68">÷</text>
+      <rect x="865" y="248" width="53" height="37" rx="12" fill="#D9EEE7"/><text x="891" y="272" fill="#167C68">×</text>
+      <rect x="679" y="291" width="53" height="37" rx="12" fill="#FFFFFF"/><text x="705" y="315" fill="#172C29">7</text>
+      <rect x="741" y="291" width="53" height="37" rx="12" fill="#FFFFFF"/><text x="767" y="315" fill="#172C29">8</text>
+      <rect x="803" y="291" width="53" height="37" rx="12" fill="#FFFFFF"/><text x="829" y="315" fill="#172C29">9</text>
+      <rect x="865" y="291" width="53" height="37" rx="12" fill="#D9EEE7"/><text x="891" y="315" fill="#167C68">−</text>
+      <rect x="679" y="334" width="53" height="37" rx="12" fill="#FFFFFF"/><text x="705" y="358" fill="#172C29">4</text>
+      <rect x="741" y="334" width="53" height="37" rx="12" fill="#FFFFFF"/><text x="767" y="358" fill="#172C29">5</text>
+      <rect x="803" y="334" width="53" height="37" rx="12" fill="#FFFFFF"/><text x="829" y="358" fill="#172C29">6</text>
+      <rect x="865" y="334" width="53" height="37" rx="12" fill="#D9EEE7"/><text x="891" y="358" fill="#167C68">+</text>
+      <rect x="679" y="377" width="53" height="37" rx="12" fill="#FFFFFF"/><text x="705" y="401" fill="#172C29">1</text>
+      <rect x="741" y="377" width="53" height="37" rx="12" fill="#FFFFFF"/><text x="767" y="401" fill="#172C29">2</text>
+      <rect x="803" y="377" width="53" height="37" rx="12" fill="#FFFFFF"/><text x="829" y="401" fill="#172C29">3</text>
+      <rect x="865" y="377" width="53" height="37" rx="12" fill="#167C68"/><text x="891" y="401" fill="#FFFFFF">=</text>
+    </g>
+  </g>
+</svg>

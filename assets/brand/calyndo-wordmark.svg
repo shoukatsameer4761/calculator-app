@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="220" viewBox="0 0 850 220" fill="none">
+  <title>Calyndo wordmark</title>
+  <g transform="translate(8 8) scale(.4)">
+    <path d="M344 143a158 158 0 1 0 0 226" stroke="#167C68" stroke-width="42" stroke-linecap="round"/>
+    <path d="M350 224h70M350 288h70" stroke="#C89D3D" stroke-width="25" stroke-linecap="round"/>
+    <circle cx="258" cy="256" r="18" fill="#172C29"/>
+  </g>
+  <text x="190" y="151" fill="#172C29" font-family="Avenir Next, Manrope, Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-5">calyndo</text>
+</svg>

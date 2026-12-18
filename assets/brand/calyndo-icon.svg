@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <title>Calyndo app icon</title>
+  <rect width="512" height="512" fill="#102826"/>
+  <path d="M344 143a158 158 0 1 0 0 226" stroke="#72E3C0" stroke-width="42" stroke-linecap="round"/>
+  <path d="M350 224h70M350 288h70" stroke="#F3D77A" stroke-width="25" stroke-linecap="round"/>
+  <circle cx="258" cy="256" r="18" fill="#F6F8F5"/>
+</svg>

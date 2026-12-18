@@ -1,6 +1,7 @@
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import React from 'react';
 import { Pressable, StyleSheet, Switch, Text, View } from 'react-native';
+import { useRouter } from 'expo-router';
 import { PageHeader, Panel, Screen } from '@/components/Screen';
 import { useAppStore } from '@/store/AppStore';
 import { makeTheme, ThemeMode } from '@/theme/theme';
@@ -17,11 +18,12 @@ function SettingRow({ icon, title, subtitle, trailing }: { icon: string; title: 
 
 export default function SettingsScreen() {
   const { settings, updateSettings } = useAppStore();
+  const router = useRouter();
   const theme = makeTheme(settings.theme);
   const setTheme = (value: ThemeMode) => updateSettings({ theme: value });
   return (
     <Screen scroll>
-      <PageHeader title="Settings" subtitle="Make Calcora feel like yours" />
+      <PageHeader title="Settings" subtitle="Make Calyndo feel like yours" />
       <Text style={[styles.sectionLabel, { color: theme.colors.muted }]}>APPEARANCE</Text>
       <Panel style={styles.panel}>
         <SettingRow icon="theme-light-dark" title="Color theme" subtitle="Choose a comfortable look" trailing={
@@ -52,8 +54,11 @@ export default function SettingsScreen() {
 
       <View style={styles.footer}>
         <View style={[styles.brandMark, { backgroundColor: theme.colors.accent }]}><MaterialCommunityIcons name="calculator-variant" size={17} color="#FFFFFF" /></View>
-        <Text style={[styles.brand, { color: theme.colors.text }]}>Calcora</Text>
+        <Text style={[styles.brand, { color: theme.colors.text }]}>Calyndo</Text>
         <Text style={[styles.version, { color: theme.colors.muted }]}>Version 1.0.0 · Made for the everyday</Text>
+        <Pressable accessibilityRole="link" onPress={() => router.push('/privacy')} style={{ padding: 12 }}>
+          <Text style={{ color: theme.colors.accent, fontWeight: '600', fontSize: 13 }}>Privacy policy</Text>
+        </Pressable>
       </View>
     </Screen>
   );
