@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Calcora",
+    "slug": "calcora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "calcora",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.sameer447.calcora",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#EAF3F0",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#F6F8F5"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b9ed4410-aed8-4c19-b6b1-b8a9930a87b2"
+      }
+    }
+  }
+}
