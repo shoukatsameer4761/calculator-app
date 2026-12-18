@@ -10,7 +10,7 @@
     "icon": "./assets/icon.png",
     "android": {
       "package": "com.sameer447.calyndo",
-      "versionCode": 1,
+      "versionCode": 2,
       "adaptiveIcon": {
         "backgroundColor": "#EAF3F0",
         "foregroundImage": "./assets/adaptive-icon.png",
@@ -34,7 +34,12 @@
     },
     "extra": {
       "eas": {
-        "projectId": "b9ed4410-aed8-4c19-b6b1-b8a9930a87b2"
+        "projectId": "0adc807d-f83c-4b5d-97ec-77fdb3f681c9"
+      },
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
       }
     }
   }
