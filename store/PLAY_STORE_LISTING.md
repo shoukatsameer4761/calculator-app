@@ -31,6 +31,7 @@ UNIT CONVERTER
 MADE FOR EVERYDAY USE
 • Use it without an internet connection
 • Choose a light or dark theme
+- Pick a friendly bird buddy: Pip the sparrow, Hoot the owl or Sunny the chick
 • Keep recent calculations and preferences on your device
 • Turn haptic feedback on or off
 
@@ -38,7 +39,7 @@ No account is needed. Calyndo has no ads.
 
 Calyndo is a general-purpose calculator. Unit conversions use standard factors and are intended for everyday reference.
 
-**Character count:** 839 / 4,000
+**Character count:** 952 / 4,000
 
 ## Store graphics
 

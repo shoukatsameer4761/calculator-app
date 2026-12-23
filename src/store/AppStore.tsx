@@ -5,7 +5,8 @@ import { ThemeMode } from '@/theme/theme';
 const STORE_KEY = 'calyndo.app-state.v1';
 
 export type HistoryEntry = { id: string; expression: string; result: string; createdAt: number };
-export type AppSettings = { theme: ThemeMode; haptics: boolean; precision: number };
+export type CompanionId = 'sparrow' | 'owl' | 'chick';
+export type AppSettings = { theme: ThemeMode; haptics: boolean; precision: number; companion: CompanionId };
 type StoredState = { history: HistoryEntry[]; settings: AppSettings };
 type AppStoreValue = StoredState & {
   ready: boolean;
@@ -14,7 +15,7 @@ type AppStoreValue = StoredState & {
   updateSettings: (settings: Partial<AppSettings>) => void;
 };
 
-const defaults: StoredState = { history: [], settings: { theme: 'light', haptics: true, precision: 8 } };
+const defaults: StoredState = { history: [], settings: { theme: 'light', haptics: true, precision: 8, companion: 'sparrow' } };
 const AppStoreContext = createContext<AppStoreValue | null>(null);
 
 export function AppStoreProvider({ children }: React.PropsWithChildren) {

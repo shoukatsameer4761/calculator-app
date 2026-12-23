@@ -5,7 +5,7 @@ import { useAppStore } from '@/store/AppStore';
 import { makeTheme } from '@/theme/theme';
 
 const sections = [
-  { title: 'Information stored on your device', body: 'Calyndo stores up to 100 recent calculation expressions, results and timestamps, along with your theme, haptic feedback and result precision preferences. This information stays in local app storage.' },
+  { title: 'Information stored on your device', body: 'Calyndo stores up to 100 recent calculation expressions, results and timestamps, along with your theme, bird buddy, haptic feedback and result precision preferences. This information stays in local app storage.' },
   { title: 'Information collected or shared', body: 'Calyndo does not require an account or send personal information, calculation history or preferences to the developer. The app has no advertising, analytics or social tracking services. Calculations and conversions run on your device.' },
   { title: 'Retention and deletion', body: 'Clear saved calculations from the History screen. Uninstalling Calyndo or clearing its app storage normally removes locally saved data. Android device backup settings may affect whether app data is included in a backup.' },
   { title: 'Children', body: 'Calyndo is a general-purpose utility and does not knowingly collect personal information from children.' },

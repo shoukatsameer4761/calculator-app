@@ -7,7 +7,7 @@
 - [ ] Confirm the EAS project in `app.json` belongs to the release owner; link the correct Expo account before building.
 - [ ] Increment `version` and Android `versionCode` for each release.
 - [ ] Produce a signed production AAB with `npx eas build --platform android --profile production`.
-- [ ] Install and manually check the release build on a physical Android device, including the Play icon, themed icon, splash screen, calculator, conversions, history persistence, dark mode, and back navigation.
+- [ ] Install and manually check the release build on a physical Android device, including the Play icon, themed icon, splash screen, all three bird buddies, touch motion, calculator, conversions, history persistence, dark mode, and back navigation.
 - [ ] Upload the AAB to an internal or closed testing track and address all Play Console pre-launch report findings.
 
 ## Main store listing

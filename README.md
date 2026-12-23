@@ -7,6 +7,7 @@ An offline-first calculator and unit converter built with Expo, React Native, an
 - Calculator with arithmetic precedence, parentheses, percent, memory keys, and calculation history.
 - Offline length, weight, temperature, volume, speed, and area conversions.
 - On-device history and preferences, light/dark themes, haptic feedback, and selectable result precision.
+- Pick a bird buddy (Pip the sparrow, Hoot the owl, or Sunny the chick), with gentle Reanimated motion on the mascot and touch controls.
 - EAS profiles for internal APKs and production Android App Bundles.
 
 ## Run locally

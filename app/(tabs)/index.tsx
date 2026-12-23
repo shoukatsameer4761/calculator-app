@@ -1,7 +1,9 @@
 import * as Haptics from 'expo-haptics';
 import React, { useMemo, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
+import Animated, { FadeInDown } from 'react-native-reanimated';
 import { PageHeader, Screen } from '@/components/Screen';
+import { SpringPressable } from '@/components/SpringPressable';
 import { calculateExpression, formatNumber } from '@/lib/calculate';
 import { useAppStore } from '@/store/AppStore';
 import { makeTheme } from '@/theme/theme';
@@ -104,8 +106,8 @@ export default function CalculatorScreen() {
 
   return (
     <Screen contentStyle={styles.screen}>
-      <PageHeader title="Calyndo" subtitle="Everyday math, made calm" />
-      <View style={[styles.display, { backgroundColor: theme.colors.surface, borderColor: theme.colors.border }]}>
+      <PageHeader title="Calyndo" subtitle="Pip's math corner · numbers made fun" />
+      <Animated.View entering={FadeInDown.duration(360)} style={[styles.display, { backgroundColor: theme.colors.surface, borderColor: theme.colors.border }]}>
         <View style={styles.displayTop}>
           <Text style={[styles.displayHint, { color: theme.colors.muted }]} numberOfLines={1}>{expression ? 'Expression' : 'Your calculation'}</Text>
           {memory !== 0 ? <Text style={[styles.displayHint, { color: theme.colors.accent }]}>M {formatNumber(memory, settings.precision)}</Text> : null}
@@ -115,12 +117,12 @@ export default function CalculatorScreen() {
           <Text style={[styles.error, { color: theme.colors.danger }]}>{error}</Text>
           <Text style={[styles.result, { color: theme.colors.accent }]} numberOfLines={1} adjustsFontSizeToFit>{preview ? `= ${preview}` : ''}</Text>
         </View>
-      </View>
+      </Animated.View>
       <View style={styles.memoryRow}>
         {(['MC', 'MR', 'M+', 'M-'] as const).map((item) => (
-          <Pressable key={item} onPress={() => memoryAction(item)} style={({ pressed }) => [styles.memoryKey, { backgroundColor: theme.colors.surfaceAlt, opacity: pressed ? 0.7 : 1 }]}>
+          <SpringPressable key={item} onPress={() => memoryAction(item)} style={[styles.memoryKey, { backgroundColor: theme.colors.surfaceAlt }]}>
             <Text style={[styles.memoryText, { color: theme.colors.accent }]}>{item}</Text>
-          </Pressable>
+          </SpringPressable>
         ))}
       </View>
       <View style={styles.keypad}>
@@ -128,12 +130,12 @@ export default function CalculatorScreen() {
           {row.map((key) => {
             const accent = key.kind === 'equals' || key.kind === 'operator';
             const utility = key.kind === 'utility';
-            const backgroundColor = key.kind === 'equals' ? theme.colors.accent : accent ? theme.colors.accentSoft : utility ? theme.colors.surfaceAlt : theme.colors.surface;
-            const color = key.kind === 'equals' ? theme.colors.onAccent : accent || utility ? theme.colors.accent : theme.colors.text;
-            return <Pressable key={`${key.value}-${key.label}`} accessibilityRole="button" accessibilityLabel={key.label === '⌫' ? 'Delete last digit' : key.label}
-              onPress={() => press(key)} style={({ pressed }) => [styles.key, { backgroundColor, borderColor: theme.colors.border, opacity: pressed ? 0.7 : 1 }]}>
+            const backgroundColor = key.kind === 'equals' ? theme.colors.sunshine : accent ? theme.colors.accentSoft : utility ? theme.colors.surfaceAlt : theme.colors.surface;
+            const color = key.kind === 'equals' ? theme.colors.onSunshine : accent || utility ? theme.colors.accent : theme.colors.text;
+            return <SpringPressable key={`${key.value}-${key.label}`} accessibilityRole="button" accessibilityLabel={key.label === '⌫' ? 'Delete last digit' : key.label}
+              onPress={() => press(key)} style={[styles.key, { backgroundColor, borderColor: theme.colors.border }]}>
               <Text style={[styles.keyText, { color }, key.kind === 'equals' && styles.equalsText]}>{key.label}</Text>
-            </Pressable>;
+            </SpringPressable>;
           })}
         </View>)}
       </View>
