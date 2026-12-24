@@ -1,7 +1,7 @@
-import { MaterialCommunityIcons } from '@expo/vector-icons';
 import React, { useMemo, useState } from 'react';
 import { Image, ImageSourcePropType, ImageStyle, Modal, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import Animated, { FadeInDown, useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
+import { AppIcon } from '@/components/AppIcon';
 import { PageHeader, Panel, Screen } from '@/components/Screen';
 import { SpringPressable } from '@/components/SpringPressable';
 import { categories, CategoryKey, convert } from '@/lib/conversions';
@@ -70,7 +70,7 @@ export default function ConverterScreen() {
             style={[styles.amountInput, { color: theme.colors.text }]} />
           <SpringPressable onPress={() => setPicker('from')} accessibilityLabel={`Choose starting unit, currently ${from}`} style={[styles.unitSelect, { backgroundColor: theme.colors.surface }]}>
             <Text style={[styles.unitShort, { color: theme.colors.text }]}>{from}</Text>
-            <MaterialCommunityIcons name="chevron-down" size={18} color={theme.colors.muted} />
+            <AppIcon name="chevron-down" size={18} color={theme.colors.muted} />
           </SpringPressable>
         </View>
 
@@ -81,7 +81,7 @@ export default function ConverterScreen() {
             setFrom(to);
             setTo(from);
           }} accessibilityLabel="Swap units" style={[styles.swap, { backgroundColor: theme.colors.accent }]}>
-            <Animated.View style={swapIconStyle}><MaterialCommunityIcons name="swap-vertical" size={22} color={theme.colors.onAccent} /></Animated.View>
+            <Animated.View style={swapIconStyle}><AppIcon name="swap-vertical" size={22} color={theme.colors.onAccent} /></Animated.View>
           </SpringPressable>
           <View style={[styles.dividerLine, { backgroundColor: theme.colors.border }]} />
         </View>
@@ -94,7 +94,7 @@ export default function ConverterScreen() {
           <Animated.Text key={`${converted}-${to}`} entering={FadeInDown.duration(180)} style={[styles.outputValue, { color: theme.colors.text }]} numberOfLines={1} adjustsFontSizeToFit>{converted === null ? '—' : new Intl.NumberFormat('en-US', { maximumSignificantDigits: settings.precision }).format(converted)}</Animated.Text>
           <SpringPressable onPress={() => setPicker('to')} accessibilityLabel={`Choose result unit, currently ${to}`} style={[styles.unitSelect, styles.outputUnitSelect, { backgroundColor: theme.colors.surfaceAlt }]}>
             <Text style={[styles.unitShort, { color: theme.colors.text }]}>{to}</Text>
-            <MaterialCommunityIcons name="chevron-down" size={18} color={theme.colors.muted} />
+            <AppIcon name="chevron-down" size={18} color={theme.colors.muted} />
           </SpringPressable>
         </View>
       </Panel>

@@ -1,7 +1,7 @@
-import { MaterialCommunityIcons } from '@expo/vector-icons';
 import React from 'react';
 import { Alert, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
+import { AppIcon } from '@/components/AppIcon';
 import { PageHeader, Panel, Screen } from '@/components/Screen';
 import { SpringPressable } from '@/components/SpringPressable';
 import { useAppStore } from '@/store/AppStore';
@@ -18,7 +18,7 @@ export default function HistoryScreen() {
   return (
     <Screen scroll>
       <PageHeader title="History" subtitle={history.length > 0 ? `${history.length} saved math adventure${history.length === 1 ? '' : 's'}` : 'Your saved number adventures'}
-        action={history.length > 0 ? <SpringPressable onPress={confirmClear} accessibilityRole="button" accessibilityLabel="Clear history" style={[styles.clearButton, { backgroundColor: theme.colors.surfaceAlt }]}><MaterialCommunityIcons name="delete-outline" size={19} color={theme.colors.danger} /></SpringPressable> : undefined} />
+        action={history.length > 0 ? <SpringPressable onPress={confirmClear} accessibilityRole="button" accessibilityLabel="Clear history" style={[styles.clearButton, { backgroundColor: theme.colors.surfaceAlt }]}><AppIcon name="delete-outline" size={19} color={theme.colors.danger} /></SpringPressable> : undefined} />
       {history.length === 0 ? (
         <View style={styles.emptyWrap}>
           <Animated.View entering={FadeInDown.duration(350)} style={[styles.emptyIcon, { backgroundColor: theme.colors.sky }]}><Text style={styles.emptyBird}>🐣</Text></Animated.View>

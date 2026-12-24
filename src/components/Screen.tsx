@@ -1,5 +1,6 @@
 import React from 'react';
-import { Image, SafeAreaView, ScrollView, StyleSheet, Text, View, ViewStyle } from 'react-native';
+import { Image, ScrollView, StyleSheet, Text, View, ViewStyle } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import Animated, { cancelAnimation, Easing, FadeInRight, useAnimatedStyle, useSharedValue, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
 import { useAppStore } from '@/store/AppStore';
 import { getCompanion } from '@/theme/companions';
@@ -31,7 +32,7 @@ export function Screen({ children, scroll = false, contentStyle }: React.PropsWi
   const { settings } = useAppStore();
   const theme = makeTheme(settings.theme);
   return (
-    <SafeAreaView style={[styles.safe, { backgroundColor: theme.colors.background }]}>
+    <SafeAreaView edges={['top', 'left', 'right']} style={[styles.safe, { backgroundColor: theme.colors.background }]}>
       <WoodlandBackdrop />
       {scroll ? <ScrollView contentContainerStyle={[styles.content, contentStyle]} showsVerticalScrollIndicator={false}>{children}</ScrollView>
         : <View style={[styles.content, contentStyle]}>{children}</View>}

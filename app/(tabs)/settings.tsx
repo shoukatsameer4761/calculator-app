@@ -1,18 +1,18 @@
-import { MaterialCommunityIcons } from '@expo/vector-icons';
 import React from 'react';
 import { StyleSheet, Switch, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
+import { AppIcon, AppIconName } from '@/components/AppIcon';
 import { PageHeader, Panel, Screen } from '@/components/Screen';
 import { SpringPressable } from '@/components/SpringPressable';
 import { useAppStore } from '@/store/AppStore';
 import { companions, getCompanion } from '@/theme/companions';
 import { makeTheme, ThemeMode } from '@/theme/theme';
 
-function SettingRow({ icon, title, subtitle, trailing }: { icon: string; title: string; subtitle?: string; trailing: React.ReactNode }) {
+function SettingRow({ icon, title, subtitle, trailing }: { icon: AppIconName; title: string; subtitle?: string; trailing: React.ReactNode }) {
   const { settings } = useAppStore();
   const theme = makeTheme(settings.theme);
   return <View style={[styles.row, { borderBottomColor: theme.colors.border }]}>
-    <View style={[styles.rowIcon, { backgroundColor: theme.colors.accentSoft }]}><MaterialCommunityIcons name={icon as never} size={19} color={theme.colors.accent} /></View>
+    <View style={[styles.rowIcon, { backgroundColor: theme.colors.accentSoft }]}><AppIcon name={icon} size={19} color={theme.colors.accent} /></View>
     <View style={{ flex: 1 }}><Text style={[styles.rowTitle, { color: theme.colors.text }]}>{title}</Text>{subtitle ? <Text style={[styles.rowSubtitle, { color: theme.colors.muted }]}>{subtitle}</Text> : null}</View>
     {trailing}
   </View>;
@@ -49,7 +49,7 @@ export default function SettingsScreen() {
         <SettingRow icon="theme-light-dark" title="Color theme" subtitle="Choose a comfortable look" trailing={
           <View style={[styles.segment, { backgroundColor: theme.colors.surfaceAlt }]}>
             {(['light', 'dark'] as const).map((mode) => <SpringPressable key={mode} onPress={() => setTheme(mode)} style={[styles.segmentItem, settings.theme === mode && { backgroundColor: theme.colors.surface }]}>
-              <MaterialCommunityIcons name={mode === 'light' ? 'white-balance-sunny' : 'moon-waning-crescent'} size={16} color={settings.theme === mode ? theme.colors.accent : theme.colors.muted} />
+              <AppIcon name={mode === 'light' ? 'white-balance-sunny' : 'moon-waning-crescent'} size={16} color={settings.theme === mode ? theme.colors.accent : theme.colors.muted} />
             </SpringPressable>)}
           </View>
         } />
@@ -59,7 +59,7 @@ export default function SettingsScreen() {
       <Text style={[styles.sectionLabel, { color: theme.colors.muted }]}>MATH DISPLAY</Text>
       <Panel style={styles.panel}>
         <View style={[styles.row, { borderBottomColor: theme.colors.border }]}>
-          <View style={[styles.rowIcon, { backgroundColor: theme.colors.accentSoft }]}><MaterialCommunityIcons name="numeric" size={19} color={theme.colors.accent} /></View>
+          <View style={[styles.rowIcon, { backgroundColor: theme.colors.accentSoft }]}><AppIcon name="numeric" size={19} color={theme.colors.accent} /></View>
           <View style={{ flex: 1 }}><Text style={[styles.rowTitle, { color: theme.colors.text }]}>Result precision</Text><Text style={[styles.rowSubtitle, { color: theme.colors.muted }]}>Significant digits shown</Text></View>
         </View>
         <View style={styles.precisionChoices}>
