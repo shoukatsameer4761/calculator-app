@@ -10,7 +10,7 @@
     "icon": "./assets/icon.png",
     "android": {
       "package": "com.sameer447.calyndo",
-      "versionCode": 3,
+      "versionCode": 4,
       "adaptiveIcon": {
         "backgroundColor": "#EAF3F0",
         "foregroundImage": "./assets/adaptive-icon.png",
